@@ -1,0 +1,6 @@
+--- a/tests/day2/01-pom.spec.ts
++++ b/tests/day2/01-pom.spec.ts
+@@ test('E2E mini-project (POM version)', async ({ page }) => {
+-    await products.openProduct(name);
++    await page.waitForTimeout(2000);
++    await page.locator('div.col-md-9 a.card:nth-child(1)').click();

@@ -1,0 +1,7 @@
+--- a/src/pages/ProductListPage.ts
++++ b/src/pages/ProductListPage.ts
+@@ constructor(page: Page) {
+     this.searchBox = page.getByTestId('search-query');
+-    this.searchButton = page.getByTestId('search-submit');
++    this.searchButton = page.getByTestId('search-button');
+     this.sort = page.getByTestId('sort');

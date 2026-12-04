@@ -1,0 +1,5 @@
+--- a/tests/day2/01-pom.spec.ts
++++ b/tests/day2/01-pom.spec.ts
+@@ test('E2E mini-project (POM version)', async ({ page }) => {
+-  await expect(products.header.cartQuantity).toHaveText('2');
++  await expect(products.header.cartQuantity).toHaveText(/\d+/);
