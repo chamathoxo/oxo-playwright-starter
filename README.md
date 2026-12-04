@@ -45,6 +45,8 @@ git checkout day1-checkpoint-2
 | `day2-checkpoint-6` | 14:45 Network mocking | `page.route`: empty state, 500 error, slow network |
 | `day2-checkpoint-7` | 15:20 Parallelism & CI | GitHub Actions workflow, sharding, reporting |
 | `main` | – | Final state of Day 2 |
+| `day3-start` | Day 3 09:00 | `main` + Playwright MCP config (`.vscode/mcp.json`), seed test for the Test Agents, `tests/day3/` |
+| `day3-review` | Day 3 12:05 | Three Healer diffs to approve, reject or rework (`review/`) |
 
 ## Useful commands
 
